@@ -1,11 +1,9 @@
-const ApiKey = Process.env.Api_Key;
-
 const form = document.getElementById("searchForm");
 const input = document.getElementById("SearchBar");
 
 async function getWeather(city) {
   try {
-    let url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${ApiKey}&units=metric`;
+    let url = `/.netlify/functions/weather?city=${city}`;
     let response = await fetch(url);
     let data = await response.json();
     if (data.cod === "404") {
