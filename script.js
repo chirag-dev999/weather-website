@@ -1,4 +1,4 @@
-const ApiKey = "9d637835ed3bbbd7d62f1445b8f7d12f";
+const ApiKey = Process.env.Api_Key;
 
 const form = document.getElementById("searchForm");
 const input = document.getElementById("SearchBar");
@@ -8,10 +8,10 @@ async function getWeather(city) {
     let url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${ApiKey}&units=metric`;
     let response = await fetch(url);
     let data = await response.json();
-    if (data.cod === "404"){
+    if (data.cod === "404") {
       document.getElementById("data").innerHTML =
         `<p>City not found. Try again.</p>`;
-    return;
+      return;
     }
     document.getElementById("data").innerHTML = `
   <h2>${data.name}</h2>

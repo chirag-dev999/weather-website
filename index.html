@@ -7,18 +7,28 @@
     <link rel="stylesheet" href="Style.css" />
   </head>
   <body>
-    <div id="container">
-    <h1>Weather Data</h1>
-      <div>
-        <form id="searchForm">
-          <input
-            type="text"
-            id="SearchBar"
-            placeholder="Enter the name of your city"
-          />
-        </form>
+    <div id="parent">
+      <div id="container">
+        <h1>Weather Data</h1>
+        <div>
+          <form id="searchForm">
+            <input
+              type="text"
+              id="SearchBar"
+              placeholder="Enter the name of your city"
+            />
+          </form>
+        </div>
+        <div id="data"></div>
       </div>
-      <div id="data"></div>
+    </div>
+
+    <div id="ForeCast">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
     </div>
 
     <script src="script.js"></script>

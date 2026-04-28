@@ -1,8 +1,8 @@
 body {
   height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
   background-color: #0b2e32;
   margin: 0;
   padding: 20px;
@@ -45,12 +45,34 @@ body {
     width: 95%;
     padding: 15px;
   }
-  
+
   #container h2 {
     font-size: 1.3rem;
   }
-  
+
   #container p {
     font-size: 0.9rem;
   }
+}
+
+#ForeCast {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  background-color: #507d82;
+  max-width: 1900px;
+  min-height: 450px;
+  border-radius: 8px;
+}
+#parent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.day {
+  background-color: #b7e4ea;
+  border-radius: 10px;
+  margin: 20px;
+  box-shadow: 12px 12px 30px black;
 }
