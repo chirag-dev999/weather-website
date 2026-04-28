@@ -57,12 +57,11 @@ body {
 
 #ForeCast {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 20px;
   background-color: #507d82;
-  max-width: 1900px;
-  min-height: 450px;
   border-radius: 8px;
+  padding: 20px;
 }
 #parent {
   display: flex;
@@ -70,9 +69,18 @@ body {
   justify-content: center;
 }
 
-.day {
+.card {
   background-color: #b7e4ea;
   border-radius: 10px;
-  margin: 20px;
+  padding: 15px;
   box-shadow: 12px 12px 30px black;
+  color: #000000;
+  text-align: left;
+}
+
+.card #Date{
+  background-color: #0b2e32;
+  width: 100px;
+  color: #b7e4ea;
+  text-align: center;
 }
